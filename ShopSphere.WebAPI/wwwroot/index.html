@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSphere | Modern Alışveriş Deneyimi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="glass-nav">
+            <div class="container nav-content">
+                <div class="logo" onclick="router.navigate('/')">ShopSphere</div>
+                <div class="nav-links">
+                    <div class="search-bar">
+                        <input type="text" id="search-input" placeholder="Ürün ara..." onkeyup="handleSearch(event)">
+                    </div>
+                    <a href="javascript:void(0)" onclick="router.navigate('/')">Mağaza</a>
+                    <a href="javascript:void(0)" onclick="router.navigate('/sepet')">Sepet <span id="cart-count" class="badge">0</span></a>
+                    <div id="auth-links">
+                        <a href="javascript:void(0)" onclick="router.navigate('/giris')">Giriş Yap</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main id="main-view" class="container">
+            <!-- Dynamic Content Here -->
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <p>&copy; 2026 ShopSphere | Türkiye'nin En Yeni Alışveriş Platformu</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
